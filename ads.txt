@@ -1,0 +1,5 @@
+google.com, pub-7523266930964934, DIRECT, f08c47fec0942fa0
+
+# If you add Open Bidding / header bidding partners later, add their lines here too, e.g.:
+# rise.com, PUB-ID, RESELLER
+# media.net, PUB-ID, DIRECT
